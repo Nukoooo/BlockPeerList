@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BlockPeerList/BlockPeerList.csproj" />
+  <Project Path="BlockPeerList.CounterStrikeSharp/BlockPeerList.CounterStrikeSharp.csproj" />
+</Solution>
